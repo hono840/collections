@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-09-22T09:13:19.591Z",
+  "updated_at": "2026-12-18T21:43:15.738Z",
   "updated_by": "threat-intel-refresh",
   "note": "サプライチェーン脅威インテリジェンス。malicious_packages はインストール即ブロック対象（誤検知でビルドを壊さないため、確実に悪質なものだけを列挙）。実データは .github/workflows/threat-intel-refresh.yml が GitHub malware advisory 等から日次で自動投入する。indicators / campaigns は文字列・ファイル痕跡で、ワークフロー注入スキャンや supply-chain-auditor が参照する（インストールブロックには使わない）。",
   "policy": {
@@ -27,851 +27,917 @@
     }
   ],
   "malicious_packages": {
-    "@asdfaskdjfksadhfkasf/nadaver2": {
+    "@aronnaxlin/hop-darwin-arm64": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-p368-v58m-82vj",
-      "ghsa": "GHSA-p368-v58m-82vj",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-g292-fpj8-9cxj",
+      "ghsa": "GHSA-g292-fpj8-9cxj",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@asenfotech/unplugin-element-plus": {
+    "@aronnaxlin/hop-darwin-x64": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-j296-5jqh-9cxv",
-      "ghsa": "GHSA-j296-5jqh-9cxv",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-3phj-75fw-f6r8",
+      "ghsa": "GHSA-3phj-75fw-f6r8",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@baanx/abis": {
+    "@aronnaxlin/hop-linux-x64": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-r554-rpx4-qw24",
-      "ghsa": "GHSA-r554-rpx4-qw24",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-pghm-7jq7-9438",
+      "ghsa": "GHSA-pghm-7jq7-9438",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@baanx/blockchain-config": {
+    "@asuly/check-logger": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-7cc3-jjqj-wrm5",
-      "ghsa": "GHSA-7cc3-jjqj-wrm5",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-3wfc-4h6j-3r2f",
+      "ghsa": "GHSA-3wfc-4h6j-3r2f",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@baanx/solana-lib": {
+    "@bnjs/bs58": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-pvh9-27rp-6282",
-      "ghsa": "GHSA-pvh9-27rp-6282",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-23p7-qhqw-5v6x",
+      "ghsa": "GHSA-23p7-qhqw-5v6x",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@dbbhk/ui-components": {
+    "@dead.internet/hal-ai": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-hwx5-436m-736q",
-      "ghsa": "GHSA-hwx5-436m-736q",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-r74c-fw8r-gpv8",
+      "ghsa": "GHSA-r74c-fw8r-gpv8",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@insiderintelligence/componentlibrary": {
+    "@dexwilt/mf-node": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-5h4w-mvwx-ff8q",
-      "ghsa": "GHSA-5h4w-mvwx-ff8q",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-324g-qwcj-m5gm",
+      "ghsa": "GHSA-324g-qwcj-m5gm",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@insiderintelligence/googleadmanager": {
+    "@dexwilt/node-fetch": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-76rx-jxhm-vhww",
-      "ghsa": "GHSA-76rx-jxhm-vhww",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-wgv7-q96m-9rjm",
+      "ghsa": "GHSA-wgv7-q96m-9rjm",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@nimbsuedge3/xar": {
+    "@etherprojects/logger": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-rg8r-9wp3-7jrg",
-      "ghsa": "GHSA-rg8r-9wp3-7jrg",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-9x75-j8rc-73pg",
+      "ghsa": "GHSA-9x75-j8rc-73pg",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@nimbusedge2/auth": {
+    "@feliciaa/baileys": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-9hmg-mp2c-g9wr",
-      "ghsa": "GHSA-9hmg-mp2c-g9wr",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-qj94-vq8h-vgmm",
+      "ghsa": "GHSA-qj94-vq8h-vgmm",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@nimbusedge2/authxsas": {
+    "@ferzx/xbails": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-8mrv-jcm6-9rv3",
-      "ghsa": "GHSA-8mrv-jcm6-9rv3",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-4mwh-hx4m-jh7p",
+      "ghsa": "GHSA-4mwh-hx4m-jh7p",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@nimbusedge2/authxsas1": {
+    "@highflame/overwatch-linux-arm64": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-92qm-hjm8-mp6j",
-      "ghsa": "GHSA-92qm-hjm8-mp6j",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-6rfh-vvgx-vgm9",
+      "ghsa": "GHSA-6rfh-vvgx-vgm9",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@nimbusedge2/x": {
+    "@itsliam/cielle": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-488m-x4jr-5x75",
-      "ghsa": "GHSA-488m-x4jr-5x75",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-m2jp-9pv8-wf6f",
+      "ghsa": "GHSA-m2jp-9pv8-wf6f",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@nimbusedge2/xa": {
+    "@jetavie404/baileys": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-m4pg-jjmc-xgr9",
-      "ghsa": "GHSA-m4pg-jjmc-xgr9",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-9jvf-45xc-hp5p",
+      "ghsa": "GHSA-9jvf-45xc-hp5p",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@pwaplatform/module-sso-integration": {
+    "@landstrip/landstrip-win32-x64": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-26h7-cmv3-wgv6",
-      "ghsa": "GHSA-26h7-cmv3-wgv6",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-2423-44gf-6p4r",
+      "ghsa": "GHSA-2423-44gf-6p4r",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@shared-runtime/modules": {
+    "@logforge/pino-pretty-logger": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-g85c-jph7-8q4r",
-      "ghsa": "GHSA-g85c-jph7-8q4r",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-wfmp-hq6m-rvfr",
+      "ghsa": "GHSA-wfmp-hq6m-rvfr",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@shared-web/assets": {
+    "@manbaout-08/dsh-virtual-desktop": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-vmr9-5w3x-4v98",
-      "ghsa": "GHSA-vmr9-5w3x-4v98",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-qw4q-vmfr-32h2",
+      "ghsa": "GHSA-qw4q-vmfr-32h2",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@shared-web/utils": {
+    "@neope/keyframe-sync": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-29f7-pqf4-c94j",
-      "ghsa": "GHSA-29f7-pqf4-c94j",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-x9hc-pc7w-4h7v",
+      "ghsa": "GHSA-x9hc-pc7w-4h7v",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@siriusbeyond/auth": {
+    "@npsin-oreo/design-system": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-5x48-2mvx-rc23",
-      "ghsa": "GHSA-5x48-2mvx-rc23",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-w9qc-3mh2-j3cf",
+      "ghsa": "GHSA-w9qc-3mh2-j3cf",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@siriusbeyond/ui": {
+    "@reachdog/mcp": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-vw2m-5qq2-7qwg",
-      "ghsa": "GHSA-vw2m-5qq2-7qwg",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-26w2-f4rr-5w8m",
+      "ghsa": "GHSA-26w2-f4rr-5w8m",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@siriusbeyond/utils": {
+    "@slackgram/logger": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-446r-4pr8-w423",
-      "ghsa": "GHSA-446r-4pr8-w423",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-9hgm-2p3p-636c",
+      "ghsa": "GHSA-9hgm-2p3p-636c",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@uh-platform/cloud": {
+    "@tabrex/bs58": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-g4jv-48fc-mhh2",
-      "ghsa": "GHSA-g4jv-48fc-mhh2",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-5pqr-qqj5-53w4",
+      "ghsa": "GHSA-5pqr-qqj5-53w4",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@uh-platform/domain-widget": {
+    "@tabrex/helius-sdk": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-xh82-8x4m-9w6c",
-      "ghsa": "GHSA-xh82-8x4m-9w6c",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-gx23-hfcw-wwgf",
+      "ghsa": "GHSA-gx23-hfcw-wwgf",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@uh-platform/nadaver": {
+    "@tsjunk/chalk": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-5r3f-92qc-25rr",
-      "ghsa": "GHSA-5r3f-92qc-25rr",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-4f5r-mwcj-r7h4",
+      "ghsa": "GHSA-4f5r-mwcj-r7h4",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@uh-platform/nadaver2": {
+    "@willaimg/yatsp": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-99r3-9hc2-372p",
-      "ghsa": "GHSA-99r3-9hc2-372p",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-jp9h-r2jj-mm3x",
+      "ghsa": "GHSA-jp9h-r2jj-mm3x",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@uh-platform/webcard": {
+    "@winstonts/winston2": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-5h99-j25f-5q62",
-      "ghsa": "GHSA-5h99-j25f-5q62",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-8m76-5v43-xrmr",
+      "ghsa": "GHSA-8m76-5v43-xrmr",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@uol-afiliados/affiliated-config-lib": {
+    "alderfen-opal": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-mh6g-473c-fvhx",
-      "ghsa": "GHSA-mh6g-473c-fvhx",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-w5qv-h3pv-qj77",
+      "ghsa": "GHSA-w5qv-h3pv-qj77",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@vite-mcp/vite-type": {
+    "alderquay-mist": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-mqf9-3wx8-45cj",
-      "ghsa": "GHSA-mqf9-3wx8-45cj",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-jg79-7g6p-w777",
+      "ghsa": "GHSA-jg79-7g6p-w777",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@vite-pro/vite-ui": {
+    "amber-drift-web": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-phpx-wpr2-26pv",
-      "ghsa": "GHSA-phpx-wpr2-26pv",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-8qxf-9pw6-hhvc",
+      "ghsa": "GHSA-8qxf-9pw6-hhvc",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@vite-tab/tab": {
+    "ashvale-garnet": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-74pv-97c8-9hfp",
-      "ghsa": "GHSA-74pv-97c8-9hfp",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-h89w-2wv3-jr5c",
+      "ghsa": "GHSA-h89w-2wv3-jr5c",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@vite-tab/tabui": {
+    "avelmori": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-q5h9-3mvh-45cf",
-      "ghsa": "GHSA-q5h9-3mvh-45cf",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-4f89-p7cx-r9x8",
+      "ghsa": "GHSA-4f89-p7cx-r9x8",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@vite-ts/vite-ui": {
+    "birchmere-agate": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-jm6h-xxm2-2mr3",
-      "ghsa": "GHSA-jm6h-xxm2-2mr3",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-xvv8-g2x3-322h",
+      "ghsa": "GHSA-xvv8-g2x3-322h",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@vitets/vite-ts": {
+    "birchmere-dune": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-733v-wc48-f65r",
-      "ghsa": "GHSA-733v-wc48-f65r",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-3qcj-g3vx-c6hh",
+      "ghsa": "GHSA-3qcj-g3vx-c6hh",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@woodpecker-web-shared/components": {
+    "boevtracker-backend": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-8hq6-gvg5-x8wq",
-      "ghsa": "GHSA-8hq6-gvg5-x8wq",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-rwvx-m6pq-9hhq",
+      "ghsa": "GHSA-rwvx-m6pq-9hhq",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "@zig-design-system/react": {
+    "boevtracker-frontend": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-rqjq-px4f-2m8r",
-      "ghsa": "GHSA-rqjq-px4f-2m8r",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-3p27-qm8r-qh64",
+      "ghsa": "GHSA-3p27-qm8r-qh64",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "action-slack-message-root": {
+    "bootstrapper-takata": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-48hx-h7cw-h342",
-      "ghsa": "GHSA-48hx-h7cw-h342",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-gh8f-gpqm-pg97",
+      "ghsa": "GHSA-gh8f-gpqm-pg97",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "better-envforge": {
+    "brackenford-opal": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-9x97-m747-42gc",
-      "ghsa": "GHSA-9x97-m747-42gc",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-73qh-h2gr-gpvf",
+      "ghsa": "GHSA-73qh-h2gr-gpvf",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "blue-string-formatter-utilss": {
+    "briarford-calcite": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-4g26-86h7-34h3",
-      "ghsa": "GHSA-4g26-86h7-34h3",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-8wp8-ff42-r3rh",
+      "ghsa": "GHSA-8wp8-ff42-r3rh",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "bnppf-flag-icons": {
+    "canvas-preview-probe": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-r56f-8237-82ch",
-      "ghsa": "GHSA-r56f-8237-82ch",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-556r-q8fh-pg9c",
+      "ghsa": "GHSA-556r-q8fh-pg9c",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "bulk-add-sdk": {
+    "cedar-lumen-web": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-j7qr-p7vp-jvhx",
-      "ghsa": "GHSA-j7qr-p7vp-jvhx",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-cj7j-87g6-9h4w",
+      "ghsa": "GHSA-cj7j-87g6-9h4w",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "byted-commerce-materials": {
+    "cedarbrook-jasper": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-j9hx-j6cf-phx5",
-      "ghsa": "GHSA-j9hx-j6cf-phx5",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-8hf7-4246-ggxg",
+      "ghsa": "GHSA-8hf7-4246-ggxg",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "bytepack-probe-a7x3": {
+    "cedarwyn-stone": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-pjjj-2389-rwj6",
-      "ghsa": "GHSA-pjjj-2389-rwj6",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-89qp-88x4-cpfx",
+      "ghsa": "GHSA-89qp-88x4-cpfx",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "catwrestlingbird": {
+    "cobalt-loop-ueuse2": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-48qc-pw85-j8gf",
-      "ghsa": "GHSA-48qc-pw85-j8gf",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-9h8m-f3vh-hwf9",
+      "ghsa": "GHSA-9h8m-f3vh-hwf9",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "catwrestlinghuman": {
+    "codegoblin-darwin-arm64": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-6p69-rvw3-pvrv",
-      "ghsa": "GHSA-6p69-rvw3-pvrv",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-68qw-ccv3-2w2w",
+      "ghsa": "GHSA-68qw-ccv3-2w2w",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "chai-as-indexed": {
+    "config-normalizer-node": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-727r-6hg5-947x",
-      "ghsa": "GHSA-727r-6hg5-947x",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-6xrh-hj5q-wp9c",
+      "ghsa": "GHSA-6xrh-hj5q-wp9c",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "chai-as-viem": {
+    "copperwick-jade": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-c67f-wr24-prw9",
-      "ghsa": "GHSA-c67f-wr24-prw9",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-j7wv-hvc3-3r9w",
+      "ghsa": "GHSA-j7wv-hvc3-3r9w",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "chai-testing": {
+    "create-shopnex-app": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-5jvh-cf7p-qx9w",
-      "ghsa": "GHSA-5jvh-cf7p-qx9w",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-ffx2-vw4w-c2qw",
+      "ghsa": "GHSA-ffx2-vw4w-c2qw",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "chat-adapter-matrix": {
+    "dynamoveto": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-2rg8-m9rx-gfhf",
-      "ghsa": "GHSA-2rg8-m9rx-gfhf",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-c868-r8q9-g695",
+      "ghsa": "GHSA-c868-r8q9-g695",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "commerce-materials": {
+    "effect-language-service": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-79cv-pg4c-wmph",
-      "ghsa": "GHSA-79cv-pg4c-wmph",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-qc8j-q5vc-j52v",
+      "ghsa": "GHSA-qc8j-q5vc-j52v",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "de-morgan": {
+    "elmstead-beryl": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-2vc2-gwg3-2gpx",
-      "ghsa": "GHSA-2vc2-gwg3-2gpx",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-w983-rxrm-9j5h",
+      "ghsa": "GHSA-w983-rxrm-9j5h",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "element-plus-vite-cli": {
+    "ep_cleantheme": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-2w5j-q26r-6m9w",
-      "ghsa": "GHSA-2w5j-q26r-6m9w",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-3834-fgf2-m5pw",
+      "ghsa": "GHSA-3834-fgf2-m5pw",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "emoji-prints-fancy": {
+    "ep-theme-clean": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-m523-mggx-3fgr",
-      "ghsa": "GHSA-m523-mggx-3fgr",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-7vj6-r4fx-9jh3",
+      "ghsa": "GHSA-7vj6-r4fx-9jh3",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "feed-widget-helper": {
+    "esbuilder-runner": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-fgrp-3g95-g56v",
-      "ghsa": "GHSA-fgrp-3g95-g56v",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-8p6j-3398-mpfv",
+      "ghsa": "GHSA-8p6j-3398-mpfv",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "gemini-computer-use": {
+    "eslint-plugin-intelligent-network": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-4cwr-c4gf-f9r4",
-      "ghsa": "GHSA-4cwr-c4gf-f9r4",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-x5h2-36v3-jhqv",
+      "ghsa": "GHSA-x5h2-36v3-jhqv",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "hardhat-base": {
+    "f0-content-parser": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-g59v-28j4-2r85",
-      "ghsa": "GHSA-g59v-28j4-2r85",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-7375-c48v-92mx",
+      "ghsa": "GHSA-7375-c48v-92mx",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "hardhat-devkit": {
+    "fernmere-quartz": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-2wmg-qp72-3736",
-      "ghsa": "GHSA-2wmg-qp72-3736",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-cx58-w74r-xjfw",
+      "ghsa": "GHSA-cx58-w74r-xjfw",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "homestack-cheer": {
+    "fernwick-opal": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-fqjq-jxmv-48qv",
-      "ghsa": "GHSA-fqjq-jxmv-48qv",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-57w8-mw9h-3hgw",
+      "ghsa": "GHSA-57w8-mw9h-3hgw",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "internallib_v949": {
+    "flexi-r9x": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-4qw5-jqr6-c4fj",
-      "ghsa": "GHSA-4qw5-jqr6-c4fj",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-3j8q-377f-8vwg",
+      "ghsa": "GHSA-3j8q-377f-8vwg",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "keroeltop": {
+    "foxmere-alabaster": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-gg5m-rqpp-c9xf",
-      "ghsa": "GHSA-gg5m-rqpp-c9xf",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-q3j6-vrcj-8599",
+      "ghsa": "GHSA-q3j6-vrcj-8599",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "keroeltopgg": {
+    "furukotest": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-p3m2-65cv-vjqj",
-      "ghsa": "GHSA-p3m2-65cv-vjqj",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-gxqj-7m3v-r3wj",
+      "ghsa": "GHSA-gxqj-7m3v-r3wj",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "keroeltopkk": {
+    "harbor-mist-web": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-gr8g-435h-492g",
-      "ghsa": "GHSA-gr8g-435h-492g",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-r458-9r7g-5qq3",
+      "ghsa": "GHSA-r458-9r7g-5qq3",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "keroeltopkkk": {
+    "hawthornbank-beryl": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-4cvc-3pxq-6v5f",
-      "ghsa": "GHSA-4cvc-3pxq-6v5f",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-wvxv-j9rq-f837",
+      "ghsa": "GHSA-wvxv-j9rq-f837",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "math-universe": {
+    "hazelreach-slate": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-97cg-r346-fg22",
-      "ghsa": "GHSA-97cg-r346-fg22",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-jgwg-9563-62vj",
+      "ghsa": "GHSA-jgwg-9563-62vj",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "mathmain": {
+    "heathford-zircon": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-v6mx-2p6p-3628",
-      "ghsa": "GHSA-v6mx-2p6p-3628",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-4wfv-j39c-m2mg",
+      "ghsa": "GHSA-4wfv-j39c-m2mg",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "mathsbase": {
+    "ivydale-citrine": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-v4cx-64j6-84xm",
-      "ghsa": "GHSA-v4cx-64j6-84xm",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-r29g-g54g-gpc9",
+      "ghsa": "GHSA-r29g-g54g-gpc9",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "my-cdn-script": {
+    "keyframes-namespace-kit": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-r55v-7qcq-fvr9",
-      "ghsa": "GHSA-r55v-7qcq-fvr9",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-7hf4-j55r-44p2",
+      "ghsa": "GHSA-7hf4-j55r-44p2",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "my-ctf-helper-script-9921": {
+    "kindle-path-e9b8": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-qhgh-m36j-h879",
-      "ghsa": "GHSA-qhgh-m36j-h879",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-9r68-hhmx-8hvv",
+      "ghsa": "GHSA-9r68-hhmx-8hvv",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "npmscript_tesstalert_unpkg": {
+    "larchwick-jasper": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-r2rm-wm4f-f55p",
-      "ghsa": "GHSA-r2rm-wm4f-f55p",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-hfpr-784h-93jm",
+      "ghsa": "GHSA-hfpr-784h-93jm",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "npx-test-ma980": {
+    "leonardo-baileys": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-9vj4-6r95-2p6w",
-      "ghsa": "GHSA-9vj4-6r95-2p6w",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-2rxp-mf7w-qv74",
+      "ghsa": "GHSA-2rxp-mf7w-qv74",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "openmct-heatmap": {
+    "lumeravi": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-qx52-2xq4-3x3v",
-      "ghsa": "GHSA-qx52-2xq4-3x3v",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-gcf7-f292-5f4g",
+      "ghsa": "GHSA-gcf7-f292-5f4g",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "pf23727": {
+    "mapleford-onyx": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-cm8q-25x5-5426",
-      "ghsa": "GHSA-cm8q-25x5-5426",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-pwrg-pw9p-mvrw",
+      "ghsa": "GHSA-pwrg-pw9p-mvrw",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "pf25133": {
+    "marshvale-lichen": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-prrp-f648-8673",
-      "ghsa": "GHSA-prrp-f648-8673",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-h4wg-7598-h92j",
+      "ghsa": "GHSA-h4wg-7598-h92j",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "pf25262": {
+    "meadowquay-flint": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-w55g-75g8-c4wj",
-      "ghsa": "GHSA-w55g-75g8-c4wj",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-x5p8-8q24-hf3v",
+      "ghsa": "GHSA-x5p8-8q24-hf3v",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "pflag14570": {
+    "meravilo": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-j2x3-5g59-p27j",
-      "ghsa": "GHSA-j2x3-5g59-p27j",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-j7m9-px47-cvjv",
+      "ghsa": "GHSA-j7m9-px47-cvjv",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "pflag29424": {
+    "moontasks-lite": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-rmcq-vcrh-wjpw",
-      "ghsa": "GHSA-rmcq-vcrh-wjpw",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-33wr-27gg-5fjc",
+      "ghsa": "GHSA-33wr-27gg-5fjc",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "radio-player-theme": {
+    "neravelo": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-3rj7-hf4w-jh5c",
-      "ghsa": "GHSA-3rj7-hf4w-jh5c",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-gjrm-264j-m64x",
+      "ghsa": "GHSA-gjrm-264j-m64x",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "react-context-form-tdsss": {
+    "noraveli": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-pg33-6m24-4p63",
-      "ghsa": "GHSA-pg33-6m24-4p63",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-8357-cx2g-qvq9",
+      "ghsa": "GHSA-8357-cx2g-qvq9",
+      "added": "2026-12-18",
+      "source": "github-advisory"
+    },
+    "norvella-cove": {
+      "versions": [
+        "*"
+      ],
+      "campaign": "npm-malware",
+      "severity": "critical",
+      "reference": "https://github.com/advisories/GHSA-w255-xfx8-f3hr",
+      "ghsa": "GHSA-w255-xfx8-f3hr",
+      "added": "2026-12-18",
+      "source": "github-advisory"
+    },
+    "obscura-core": {
+      "versions": [
+        "*"
+      ],
+      "campaign": "npm-malware",
+      "severity": "critical",
+      "reference": "https://github.com/advisories/GHSA-pwx2-79c7-4ggr",
+      "ghsa": "GHSA-pwx2-79c7-4ggr",
+      "added": "2026-12-18",
+      "source": "github-advisory"
+    },
+    "postcss-animated-css-plugin": {
+      "versions": [
+        "*"
+      ],
+      "campaign": "npm-malware",
+      "severity": "critical",
+      "reference": "https://github.com/advisories/GHSA-ccw8-92xh-6qhv",
+      "ghsa": "GHSA-ccw8-92xh-6qhv",
+      "added": "2026-12-18",
+      "source": "github-advisory"
+    },
+    "referrer-policy-lab": {
+      "versions": [
+        "*"
+      ],
+      "campaign": "npm-malware",
+      "severity": "critical",
+      "reference": "https://github.com/advisories/GHSA-9vrq-63g7-64jf",
+      "ghsa": "GHSA-9vrq-63g7-64jf",
+      "added": "2026-12-18",
+      "source": "github-advisory"
+    },
+    "rowanvale-mica": {
+      "versions": [
+        "*"
+      ],
+      "campaign": "npm-malware",
+      "severity": "critical",
+      "reference": "https://github.com/advisories/GHSA-3m46-4hpq-p2pj",
+      "ghsa": "GHSA-3m46-4hpq-p2pj",
+      "added": "2026-12-18",
+      "source": "github-advisory"
+    },
+    "selvoro": {
+      "versions": [
+        "*"
+      ],
+      "campaign": "npm-malware",
+      "severity": "critical",
+      "reference": "https://github.com/advisories/GHSA-8rxw-rjj5-9gff",
+      "ghsa": "GHSA-8rxw-rjj5-9gff",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
     "shai-hulud-test-sentinel": {
@@ -884,246 +950,180 @@
       "added": "2026-06-06",
       "source": "seed"
     },
-    "siriusbeyond": {
+    "solaveni": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-4pq9-9r53-4chh",
-      "ghsa": "GHSA-4pq9-9r53-4chh",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-2w9w-2g9v-8w3q",
+      "ghsa": "GHSA-2w9w-2g9v-8w3q",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "sorrawit-dev-helper": {
+    "sorrelbank-quartz": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-6rc9-cghh-frwr",
-      "ghsa": "GHSA-6rc9-cghh-frwr",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-g59f-wrhj-gxg9",
+      "ghsa": "GHSA-g59f-wrhj-gxg9",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "starbucks-sdk": {
+    "stonebrook-amber": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-6m74-h462-fr23",
-      "ghsa": "GHSA-6m74-h462-fr23",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-85cv-v3rh-hvj4",
+      "ghsa": "GHSA-85cv-v3rh-hvj4",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "tailwindcss-forms-ui": {
+    "store-topstraching-by": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-fc5q-m33g-rp9c",
-      "ghsa": "GHSA-fc5q-m33g-rp9c",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-83pf-r3jc-hp3m",
+      "ghsa": "GHSA-83pf-r3jc-hp3m",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test-react-app-in": {
+    "tailwind-animated-css-plugin": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-wm2w-4m2r-mv73",
-      "ghsa": "GHSA-wm2w-4m2r-mv73",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-q72c-ww2g-7f34",
+      "ghsa": "GHSA-q72c-ww2g-7f34",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test-react-app-out": {
+    "taviren": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-vx3p-fwmg-p7g8",
-      "ghsa": "GHSA-vx3p-fwmg-p7g8",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-vmj7-6p36-m9gv",
+      "ghsa": "GHSA-vmj7-6p36-m9gv",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test-react-app-way": {
+    "tencent-pcmgr-mcp": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-264w-9h55-v637",
-      "ghsa": "GHSA-264w-9h55-v637",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-7x2r-9frc-mwc6",
+      "ghsa": "GHSA-7x2r-9frc-mwc6",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test12vv36": {
+    "tsp-client": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-7f39-795r-gxj4",
-      "ghsa": "GHSA-7f39-795r-gxj4",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-m6mq-88g3-xf32",
+      "ghsa": "GHSA-m6mq-88g3-xf32",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test1df23": {
+    "udclient": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-78p9-g7q9-mcjw",
-      "ghsa": "GHSA-78p9-g7q9-mcjw",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-4hcp-53vx-xh2v",
+      "ghsa": "GHSA-4hcp-53vx-xh2v",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test1gg234": {
+    "ungbails": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-w7fw-w5xv-5p8v",
-      "ghsa": "GHSA-w7fw-w5xv-5p8v",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-56rw-qf43-3h6j",
+      "ghsa": "GHSA-56rw-qf43-3h6j",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test1hh235": {
+    "velnori": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-qrfc-3762-c24w",
-      "ghsa": "GHSA-qrfc-3762-c24w",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-jgwh-pw96-9w8c",
+      "ghsa": "GHSA-jgwh-pw96-9w8c",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test1ro": {
+    "velvet-iris-web": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-8rr3-xrmc-xvjf",
-      "ghsa": "GHSA-8rr3-xrmc-xvjf",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-62fg-9hx4-j9cj",
+      "ghsa": "GHSA-62fg-9hx4-j9cj",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test1sdsd2": {
+    "willow-fern-web": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-9mc8-mrvr-f664",
-      "ghsa": "GHSA-9mc8-mrvr-f664",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-6xq9-4wqj-jc25",
+      "ghsa": "GHSA-6xq9-4wqj-jc25",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test89-auth": {
+    "willowmere-flint": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-7868-hxr7-g8r6",
-      "ghsa": "GHSA-7868-hxr7-g8r6",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-56q7-3c25-r452",
+      "ghsa": "GHSA-56q7-3c25-r452",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test890-auth": {
+    "wyverent": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-xvpv-wq7p-548c",
-      "ghsa": "GHSA-xvpv-wq7p-548c",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-76xx-88x9-9qp8",
+      "ghsa": "GHSA-76xx-88x9-9qp8",
+      "added": "2026-12-18",
       "source": "github-advisory"
     },
-    "test899-auth": {
+    "zephyr-kit-hs62": {
       "versions": [
         "*"
       ],
       "campaign": "npm-malware",
       "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-jf2q-w77c-99vv",
-      "ghsa": "GHSA-jf2q-w77c-99vv",
-      "added": "2026-09-22",
-      "source": "github-advisory"
-    },
-    "test8999-auth": {
-      "versions": [
-        "*"
-      ],
-      "campaign": "npm-malware",
-      "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-25wf-vfrc-2r82",
-      "ghsa": "GHSA-25wf-vfrc-2r82",
-      "added": "2026-09-22",
-      "source": "github-advisory"
-    },
-    "testmgkregme": {
-      "versions": [
-        "*"
-      ],
-      "campaign": "npm-malware",
-      "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-hc49-rwm2-p2w7",
-      "ghsa": "GHSA-hc49-rwm2-p2w7",
-      "added": "2026-09-22",
-      "source": "github-advisory"
-    },
-    "transform-es2015-unicode-regex": {
-      "versions": [
-        "*"
-      ],
-      "campaign": "npm-malware",
-      "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-jcxm-5v55-599q",
-      "ghsa": "GHSA-jcxm-5v55-599q",
-      "added": "2026-09-22",
-      "source": "github-advisory"
-    },
-    "wos-library": {
-      "versions": [
-        "*"
-      ],
-      "campaign": "npm-malware",
-      "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-mfwv-9gcf-2mww",
-      "ghsa": "GHSA-mfwv-9gcf-2mww",
-      "added": "2026-09-22",
-      "source": "github-advisory"
-    },
-    "wos-library-ui": {
-      "versions": [
-        "*"
-      ],
-      "campaign": "npm-malware",
-      "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-wh36-rj36-m3ff",
-      "ghsa": "GHSA-wh36-rj36-m3ff",
-      "added": "2026-09-22",
-      "source": "github-advisory"
-    },
-    "x509-escaping": {
-      "versions": [
-        "*"
-      ],
-      "campaign": "npm-malware",
-      "severity": "critical",
-      "reference": "https://github.com/advisories/GHSA-fq85-7xqm-cgj9",
-      "ghsa": "GHSA-fq85-7xqm-cgj9",
-      "added": "2026-09-22",
+      "reference": "https://github.com/advisories/GHSA-r3f9-mhm5-cpf6",
+      "ghsa": "GHSA-r3f9-mhm5-cpf6",
+      "added": "2026-12-18",
       "source": "github-advisory"
     }
   },
@@ -1165,7 +1165,7 @@
   },
   "stats": {
     "malicious_packages": 100,
-    "from_advisories": 112,
+    "from_advisories": 150,
     "preserved_manual": 1,
     "window_days": 180
   }
